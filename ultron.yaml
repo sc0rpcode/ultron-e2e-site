@@ -1,0 +1,1 @@
+{"summary":"Static nginx test site","composeFiles":["docker-compose.yml"],"publicService":"web","internalPort":80,"healthPath":"/","buildOnServer":false,"env":[],"proxy":"EDGE"}
